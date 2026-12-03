@@ -6,7 +6,7 @@ const json=(data,status=200)=>Response.json(data,{status,headers});
 const hash=s=>createHash("sha256").update(s).digest();
 function allowed(req){
  const secret=process.env.PHOTO_ADMIN_PASSWORD;
- return Boolean(secret && secret.length>=24 && timingSafeEqual(hash(req.headers.get("authorization")||""),hash("Bearer "+secret)));
+ return Boolean(secret && secret.length>=14 && timingSafeEqual(hash(req.headers.get("authorization")||""),hash("Bearer "+secret)));
 }
 function clean(s,max){return typeof s==="string"?s.trim().slice(0,max):"";}
 const validId=s=>/^[a-f0-9-]{36}$/.test(s||"");
