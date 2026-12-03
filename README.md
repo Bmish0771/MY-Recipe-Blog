@@ -1,4 +1,4 @@
-# Bharat Mishra — Beverage Lab
+# The Editorial Journal — Bharat Mishra
 
 Static editorial website. Original uploaded files remain in the repository root, outside the deployment folder. Preview by opening site/index.html or serving site with python -m http.server --directory site 8000.
 
